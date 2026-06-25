@@ -1,0 +1,3 @@
+﻿  FileName.c
+D:\資料\大學報告\C語言\自主學習_軟創二_513170380_宋嘉竑\Project1\Project1\FileName.c(15,8): warning C4244: '函式': 將 'time_t' 轉換為 'unsigned int'，由於類型不同，可能導致資料遺失
+  Project1.vcxproj -> D:\資料\大學報告\C語言\自主學習_軟創二_513170380_宋嘉竑\Project1\x64\Debug\Project1.exe
